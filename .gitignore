@@ -1,0 +1,38 @@
+# ===== 密钥与凭证（绝不入库）=====
+*.key
+*.pem
+.env
+.env.*
+secrets.*
+*credentials*
+api_keys.*
+
+# ===== Python 临时产物 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ===== 向量索引本地缓存（进阶层用，应存云端而非入库）=====
+/vector_cache/
+*.index
+*.faiss
+embeddings/*.bin
+
+# ===== 编辑器 / 系统临时文件 =====
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# ===== harness 运行时缓存（每个环境本地生成，不应共享）=====
+.workbuddy/memory/
+.workbuddy/cache/
+*.log
+
+# ===== 本地草稿（不想沉淀的临时笔记放这里）=====
+/scratch/
