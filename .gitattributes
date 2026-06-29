@@ -1,0 +1,13 @@
+# 跨平台换行符规范：保证脚本在 macOS/Linux 上可执行
+# shell 脚本强制 LF（CRLF 会导致 Linux/Mac 上无法运行）
+*.sh    text eol=lf
+*.py    text eol=lf
+
+# Markdown / 文本默认按平台处理
+*.md    text
+*.txt   text
+
+# 防止二进制被误改
+*.bin   binary
+*.faiss binary
+*.index binary
